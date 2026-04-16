@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAIFAR COLLECTION — Home</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="grain-overlay">
+  <div id="pageLoader" class="page-loader">
+    <img src="Gemini_Generated_Image_dlw9xndlw9xndlw9.png" alt="Haifar Logo" class="page-loader-logo">
+    <div class="page-loader-text">Haifar</div>
+    <div class="page-loader-subtext">Loading the collection...</div>
+    <div class="page-loader-bar"><div class="page-loader-progress"></div></div>
+  </div>
+<nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300" style="background: rgba(5,5,5,0.85); backdrop-filter: blur(12px);">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16 md:h-20">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="Gemini_Generated_Image_dlw9xndlw9xndlw9.png" alt="Haifar Logo" class="logo-img">
+      <span class="font-heading text-2xl md:text-3xl font-700 tracking-wider uppercase">Haifar</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="collection.html" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors">Collection</a>
+      <a href="about.html" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors">About</a>
+      <a href="#stories" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors">Stories</a>
+      <a href="contact.html" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors">Contact</a>
+      <a href="#book" class="btn-neon px-6 py-2.5 text-sm rounded-sm">Shop Now</a>
+    </div>
+    <button id="mobileMenuBtn" class="md:hidden text-white"><i data-lucide="menu" class="w-6 h-6"></i></button>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden bg-dark-400 border-t border-white/5">
+    <div class="px-6 py-6 flex flex-col gap-4">
+      <a href="collection.html" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors mobile-link">Collection</a>
+      <a href="about.html" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors mobile-link">About</a>
+      <a href="#stories" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors mobile-link">Stories</a>
+      <a href="contact.html" class="font-heading text-sm uppercase tracking-widest text-gray-400 hover:text-neon transition-colors mobile-link">Contact</a>
+      <a href="#book" class="btn-neon px-6 py-3 text-sm rounded-sm text-center mobile-link">Shop Now</a>
+    </div>
+  </div>
+</nav>
+<section class="relative min-h-screen flex items-center overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="https://picsum.photos/seed/haifar-hero-athlete/1920/1080.jpg" alt="Haifar hero" class="w-full h-full object-cover img-bw opacity-40">
+    <div class="absolute inset-0 bg-gradient-to-r from-dark-400 via-dark-400/90 to-dark-400/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-dark-400 via-transparent to-dark-400/60"></div>
+  </div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 bg-neon/10 rounded-full blur-[120px]"></div>
+  <div class="absolute top-20 right-20 w-64 h-64 bg-neon/5 rounded-full blur-[80px]"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pt-32 pb-20 w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="animate-fade-up">
+          <span class="font-heading text-xs md:text-sm uppercase tracking-[0.3em] text-neon mb-4 block">Est. 2024 — Slides & Sandals</span>
+        </div>
+        <h1 class="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[110px] font-700 uppercase leading-[0.85] tracking-tight animate-fade-up delay-1">
+          Built<br><span class="text-neon">Different</span><br><span class="text-stroke">Every Step</span>
+        </h1>
+        <p class="mt-6 md:mt-8 text-gray-400 text-sm md:text-base max-w-md leading-relaxed animate-fade-up delay-2">
+          Haifar Collection engineers slides and sandals for those who refuse to compromise. Performance materials. Aggressive design. Street-approved.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4 animate-fade-up delay-3">
+          <a href="collection.html" class="btn-neon px-8 py-4 text-sm md:text-base rounded-sm inline-flex items-center gap-3">Explore Collection <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          <a href="#book" class="btn-outline-neon px-8 py-4 text-sm md:text-base rounded-sm inline-flex items-center gap-3">Get Yours</a>
+        </div>
+      </div>
+      <div class="hidden lg:flex justify-center items-center scene-3d" id="heroScene">
+        <div class="shoe-3d relative" id="heroShoe">
+          <div class="relative w-[400px] h-[350px]">
+            <img src="https://picsum.photos/seed/haifar-slide-main/800/700.jpg" alt="Haifar Slide" class="w-full h-full object-cover rounded-lg shadow-2xl" style="filter: grayscale(60%) contrast(1.2);">
+            <div class="absolute inset-0 bg-gradient-to-t from-neon/10 to-transparent rounded-lg"></div>
+            <div class="absolute -bottom-4 -right-4 w-32 h-32 border border-neon/30 rounded-lg"></div>
+            <div class="absolute -top-4 -left-4 w-24 h-24 border border-white/10 rounded-lg"></div>
+            <div class="absolute top-4 right-4 font-heading text-xs uppercase tracking-widest text-neon bg-dark-400/80 px-3 py-1 rounded-sm backdrop-blur-sm">New Drop</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+    <span class="text-[10px] uppercase tracking-[0.3em] text-gray-600">Scroll</span>
+    <i data-lucide="chevron-down" class="w-4 h-4 text-neon"></i>
+  </div>
+</section>
+<div class="bg-neon py-3 relative overflow-hidden"><div class="strip-container"><div class="strip-content">
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Free Shipping Over $75</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ 30-Day Returns</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Performance Materials</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Limited Drops</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Street-Approved</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Free Shipping Over $75</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ 30-Day Returns</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Performance Materials</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Limited Drops</span>
+  <span class="font-heading text-xs uppercase tracking-[0.3em] text-dark-400 font-600 mx-8">★ Street-Approved</span>
+</div></div></div>
+<section id="collection" class="py-20 md:py-28 relative">
+  <div class="absolute top-0 right-0 w-80 h-80 bg-neon/5 rounded-full blur-[100px]"></div>
+  <div class="max-w-7xl mx-auto px-6 md:px-12">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12">
+      <div><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon mb-2 block">The Lineup</span><h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-700 uppercase tracking-tight">Our <span class="text-neon">Collection</span></h2></div>
+      <p class="text-gray-500 text-sm max-w-sm">Three categories. One mission — dominate every surface you step on.</p>
+    </div>
+    <div class="line-accent w-24 mb-12"></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-64 overflow-hidden"><img src="https://picsum.photos/seed/haifar-slide1/600/500.jpg" alt="Apex Slide" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"><div class="absolute top-3 left-3 bg-neon text-dark-400 font-heading text-[10px] uppercase tracking-widest font-700 px-3 py-1 rounded-sm">Bestseller</div></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Apex Slide</h3><p class="text-gray-500 text-xs mt-1 leading-relaxed">Dual-density EVA midsole. Adjustable strap. Recovery-grade cushioning.</p><div class="mt-4 flex items-center justify-between"><span class="font-heading text-2xl font-700 text-neon">$89</span><button class="btn-neon px-4 py-2 text-xs rounded-sm add-to-cart">Add to Cart</button></div></div></div>
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-64 overflow-hidden"><img src="https://picsum.photos/seed/haifar-sandal1/600/500.jpg" alt="Ridge Sandal" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"><div class="absolute top-3 left-3 bg-neon text-dark-400 font-heading text-[10px] uppercase tracking-widest font-700 px-3 py-1 rounded-sm">Popular</div></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Ridge Sandal</h3><p class="text-gray-500 text-xs mt-1 leading-relaxed">Three-point strap system. Rugged outsole. All-terrain grip.</p><div class="mt-4 flex items-center justify-between"><span class="font-heading text-2xl font-700 text-neon">$99</span><button class="btn-neon px-4 py-2 text-xs rounded-sm add-to-cart">Add to Cart</button></div></div></div>
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-64 overflow-hidden"><img src="https://picsum.photos/seed/haifar-life1/600/500.jpg" alt="Drift Slide" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Drift Slide</h3><p class="text-gray-500 text-xs mt-1 leading-relaxed">Cloud-soft footbed. Clean silhouette. From gym to street.</p><div class="mt-4 flex items-center justify-between"><span class="font-heading text-2xl font-700 text-neon">$59</span><button class="btn-neon px-4 py-2 text-xs rounded-sm add-to-cart">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+</section>
+<section id="craft" class="py-20 md:py-28 relative">
+  <div class="absolute inset-0 bg-dark-300"></div>
+  <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-neon/5 rounded-full blur-[120px]"></div>
+  <div class="relative max-w-7xl mx-auto px-6 md:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div class="relative scene-3d"><div class="shoe-3d" id="craftImage"><img src="https://picsum.photos/seed/haifar-craft-detail/800/900.jpg" alt="Craftsmanship" class="w-full h-[500px] md:h-[600px] object-cover rounded-lg img-bw"><div class="absolute inset-0 bg-gradient-to-t from-dark-400/60 to-transparent rounded-lg"></div></div></div>
+      <div><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon mb-4 block">The Process</span><h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-700 uppercase tracking-tight leading-[0.9]">Engineered<br><span class="text-neon">Not Made</span></h2><div class="line-accent w-24 mt-6 mb-6"></div><p class="text-gray-400 text-sm leading-relaxed mb-6">Every Haifar product goes through quality checkpoints before it reaches you. We don't follow trends — we set the standard for what footwear should feel, look, and perform like.</p><div class="space-y-5">
+          <div class="flex gap-4 items-start"><div class="w-10 h-10 rounded bg-neon/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="flame" class="w-5 h-5 text-neon"></i></div><div><h4 class="font-heading text-base font-600 uppercase text-white">Heat-Molded Precision</h4><p class="text-gray-500 text-xs leading-relaxed mt-1">Each footbed is thermally formed to anatomical specifications.</p></div></div>
+          <div class="flex gap-4 items-start"><div class="w-10 h-10 rounded bg-neon/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="shield-check" class="w-5 h-5 text-neon"></i></div><div><h4 class="font-heading text-base font-600 uppercase text-white">Anti-Slip Tread Tech</h4><p class="text-gray-500 text-xs leading-relaxed mt-1">Multi-directional lug pattern engineered for wet and dry surfaces.</p></div></div>
+          <div class="flex gap-4 items-start"><div class="w-10 h-10 rounded bg-neon/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="feather" class="w-5 h-5 text-neon"></i></div><div><h4 class="font-heading text-base font-600 uppercase text-white">Weight-Optimized</h4><p class="text-gray-500 text-xs leading-relaxed mt-1">Average weight: 280g. Lighter than your excuses.</p></div></div>
+          <div class="flex gap-4 items-start"><div class="w-10 h-10 rounded bg-neon/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="recycle" class="w-5 h-5 text-neon"></i></div><div><h4 class="font-heading text-base font-600 uppercase text-white">Recycled Materials</h4><p class="text-gray-500 text-xs leading-relaxed mt-1">40% post-consumer recycled content in every pair.</p></div></div>
+        </div></div>
+    </div>
+  </div>
+</section>
+<section id="team" class="py-20 md:py-28 relative">
+  <div class="absolute top-1/2 left-0 w-72 h-72 bg-neon/5 rounded-full blur-[100px] -translate-y-1/2"></div>
+  <div class="max-w-7xl mx-auto px-6 md:px-12">
+    <div class="text-center mb-14"><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon mb-2 block">The Collective</span><h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-700 uppercase tracking-tight">Behind The <span class="text-neon">Brand</span></h2><div class="line-accent w-24 mx-auto mt-6"></div></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-72 overflow-hidden"><img src="https://picsum.photos/seed/haifar-team1/500/600.jpg" alt="Founder" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-dark-400 via-transparent to-transparent"></div><div class="absolute bottom-4 left-4"><div class="bg-neon/90 text-dark-400 font-heading text-[9px] uppercase tracking-widest font-700 px-2 py-0.5 rounded-sm">Founder</div></div></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Haifar R.</h3><p class="text-neon text-xs uppercase tracking-wider mt-1">CEO & Lead Designer</p><p class="text-gray-500 text-[11px] mt-2 leading-relaxed">Former track athlete. 10 years in footwear R&D. Obsessed with sole technology.</p></div></div>
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-72 overflow-hidden"><img src="https://picsum.photos/seed/haifar-team2/500/600.jpg" alt="Head of Materials" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-dark-400 via-transparent to-transparent"></div><div class="absolute bottom-4 left-4"><div class="bg-metallic/90 text-dark-400 font-heading text-[9px] uppercase tracking-widest font-700 px-2 py-0.5 rounded-sm">Engineering</div></div></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Marcus T.</h3><p class="text-metallic text-xs uppercase tracking-wider mt-1">Head of Materials</p><p class="text-gray-500 text-[11px] mt-2 leading-relaxed">Polymer scientist. Developed our signature EVA blend.</p></div></div>
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-72 overflow-hidden"><img src="https://picsum.photos/seed/haifar-team3/500/600.jpg" alt="Creative Director" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-dark-400 via-transparent to-transparent"></div><div class="absolute bottom-4 left-4"><div class="bg-neon/90 text-dark-400 font-heading text-[9px] uppercase tracking-widest font-700 px-2 py-0.5 rounded-sm">Design</div></div></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Sana K.</h3><p class="text-neon text-xs uppercase tracking-wider mt-1">Creative Director</p><p class="text-gray-500 text-[11px] mt-2 leading-relaxed">Ex-Nike design team. Every line is intentional.</p></div></div>
+      <div class="card-dark rounded-lg overflow-hidden group"><div class="relative h-72 overflow-hidden"><img src="https://picsum.photos/seed/haifar-team4/500/600.jpg" alt="Supply Chain Lead" class="w-full h-full object-cover img-bw group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-dark-400 via-transparent to-transparent"></div><div class="absolute bottom-4 left-4"><div class="bg-metallic/90 text-dark-400 font-heading text-[9px] uppercase tracking-widest font-700 px-2 py-0.5 rounded-sm">Operations</div></div></div><div class="p-5"><h3 class="font-heading text-xl font-600 uppercase">Jake M.</h3><p class="text-metallic text-xs uppercase tracking-wider mt-1">Supply Chain Lead</p><p class="text-gray-500 text-[11px] mt-2 leading-relaxed">Logistics veteran. Ensures every pair ships on time.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="py-20 md:py-28 relative overflow-hidden"><div class="max-w-7xl mx-auto px-6 md:px-12"><h2 class="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-[120px] font-700 uppercase leading-[0.85] tracking-tight text-center"><span class="text-stroke">No</span> <span class="text-neon">Shortcuts</span><br><span class="text-white">Just </span><span class="text-stroke">Standards</span></h2></div></section>
+<section id="book" class="py-20 md:py-28 relative"><div class="absolute inset-0 bg-dark-300"></div><div class="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-neon/8 rounded-full blur-[150px]"></div><div class="relative max-w-7xl mx-auto px-6 md:px-12"><div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20"><div><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon mb-4 block">Get Yours</span><h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-700 uppercase tracking-tight leading-[0.9]">Claim<br>Your <span class="text-neon">Pair</span></h2><div class="line-accent w-24 mt-6 mb-6"></div><p class="text-gray-400 text-sm leading-relaxed mb-8">Join the Haifar movement. Come through and lock in your order. First-time buyers get 15% off automatically.</p><div class="space-y-4 mb-8"><div class="flex items-center gap-3"><i data-lucide="truck" class="w-4 h-4 text-neon"></i><span class="text-gray-400 text-xs">Free shipping on orders over $75</span></div><div class="flex items-center gap-3"><i data-lucide="rotate-ccw" class="w-4 h-4 text-neon"></i><span class="text-gray-400 text-xs">30-day no-questions-asked returns</span></div><div class="flex items-center gap-3"><i data-lucide="lock" class="w-4 h-4 text-neon"></i><span class="text-gray-400 text-xs">Secure checkout — SSL encrypted</span></div><div class="flex items-center gap-3"><i data-lucide="percent" class="w-4 h-4 text-neon"></i><span class="text-gray-400 text-xs">15% off your first order — auto applied</span></div></div></div><div><form id="orderForm" class="card-dark rounded-lg p-6 md:p-8 space-y-5"><div class="grid grid-cols-1 sm:grid-cols-2 gap-5"><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">First Name</label><input type="text" placeholder="John" class="w-full px-4 py-3 rounded-sm text-sm" required></div><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Last Name</label><input type="text" placeholder="Doe" class="w-full px-4 py-3 rounded-sm text-sm" required></div></div><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Email</label><input type="email" placeholder="john@example.com" class="w-full px-4 py-3 rounded-sm text-sm" required></div><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Phone</label><input type="tel" placeholder="+1 (555) 000-0000" class="w-full px-4 py-3 rounded-sm text-sm"></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-5"><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Select Model</label><select class="w-full px-4 py-3 rounded-sm text-sm" required><option value="">Choose...</option><option>Apex Slide — $89</option><option>Phantom Slide — $79</option><option>Turbine Slide — $69</option><option>Ridge Sandal — $99</option><option>Forge Sandal — $89</option><option>Summit Sandal — $119</option><option>Drift Slide — $59</option><option>Ease Slide — $49</option><option>Flux Sandal — $79</option></select></div><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Size (US)</label><select class="w-full px-4 py-3 rounded-sm text-sm" required><option value="">Size...</option><option>US 6</option><option>US 7</option><option>US 8</option><option>US 9</option><option>US 10</option><option>US 11</option><option>US 12</option><option>US 13</option><option>US 14</option></select></div></div><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Color Preference</label><div class="flex gap-3 mt-1"><label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="color" value="black" class="accent-[#FF5E1A]" checked><span class="text-xs text-gray-400">Black</span></label><label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="color" value="white" class="accent-[#FF5E1A]"><span class="text-xs text-gray-400">White</span></label><label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="color" value="orange" class="accent-[#FF5E1A]"><span class="text-xs text-gray-400">Neon</span></label><label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="color" value="silver" class="accent-[#FF5E1A]"><span class="text-xs text-gray-400">Silver</span></label></div></div><div><label class="font-heading text-[10px] uppercase tracking-widest text-gray-500 mb-1.5 block">Shipping Address</label><textarea placeholder="Full address..." rows="3" class="w-full px-4 py-3 rounded-sm text-sm resize-none"></textarea></div><button type="submit" class="btn-neon w-full py-4 text-base rounded-sm flex items-center justify-center gap-3" style="animation: pulse-neon 2s infinite;"><i data-lucide="shopping-bag" class="w-5 h-5"></i>Place Order — 15% Off Applied</button><p class="text-[10px] text-gray-600 text-center">By ordering, you agree to our terms. Your data is never sold.</p></form></div></div></div></section>
+<div class="bg-dark-200 py-3 border-y border-white/5 relative overflow-hidden"><div class="strip-container"><div class="strip-content" style="animation-duration: 25s; animation-direction: reverse;"><span class="font-heading text-xs uppercase tracking-[0.3em] text-gray-600 font-600 mx-8">SLIDES</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon/30 font-600 mx-8">★</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-gray-600 font-600 mx-8">SANDALS</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon/30 font-600 mx-8">★</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-gray-600 font-600 mx-8">PERFORMANCE</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon/30 font-600 mx-8">★</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-gray-600 font-600 mx-8">LIFESTYLE</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon/30 font-600 mx-8">★</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-gray-600 font-600 mx-8">HAIFAR</span><span class="font-heading text-xs uppercase tracking-[0.3em] text-neon/30 font-600 mx-8">★</span></div></div></div>
+<footer class="py-16 md:py-20 bg-dark-400"><div class="max-w-7xl mx-auto px-6 md:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14"><div><a href="index.html" class="font-heading text-3xl font-700 tracking-wider uppercase"><span class="text-neon">H</span>AI<span class="text-neon">F</span>AR</a><p class="text-gray-500 text-xs mt-3 leading-relaxed">Slides & sandals engineered for those who refuse to settle. Performance meets attitude.</p><div class="flex gap-3 mt-5"><a href="#" class="w-9 h-9 rounded bg-white/5 flex items-center justify-center hover:bg-neon/20 transition-colors"><i data-lucide="instagram" class="w-4 h-4 text-gray-400 hover:text-neon"></i></a><a href="#" class="w-9 h-9 rounded bg-white/5 flex items-center justify-center hover:bg-neon/20 transition-colors"><i data-lucide="twitter" class="w-4 h-4 text-gray-400 hover:text-neon"></i></a><a href="#" class="w-9 h-9 rounded bg-white/5 flex items-center justify-center hover:bg-neon/20 transition-colors"><i data-lucide="youtube" class="w-4 h-4 text-gray-400 hover:text-neon"></i></a><a href="#" class="w-9 h-9 rounded bg-white/5 flex items-center justify-center hover:bg-neon/20 transition-colors"><i data-lucide="facebook" class="w-4 h-4 text-gray-400 hover:text-neon"></i></a></div></div><div><h4 class="font-heading text-sm font-600 uppercase tracking-wider text-white mb-4">Collection</h4><div class="space-y-2.5"><a href="collection.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Performance Slides</a><a href="collection.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Sport Sandals</a><a href="collection.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Lifestyle</a><a href="collection.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">New Arrivals</a><a href="collection.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Best Sellers</a></div></div><div><h4 class="font-heading text-sm font-600 uppercase tracking-wider text-white mb-4">Support</h4><div class="space-y-2.5"><a href="contact.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Size Guide</a><a href="contact.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Shipping Info</a><a href="contact.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Returns & Exchanges</a><a href="contact.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">FAQ</a><a href="contact.html" class="block text-gray-500 text-xs hover:text-neon transition-colors">Contact Us</a></div></div><div><h4 class="font-heading text-sm font-600 uppercase tracking-wider text-white mb-4">Stay Connected</h4><p class="text-gray-500 text-xs mb-3">Drop your email for exclusive drops and early access.</p><form id="newsletterForm" class="flex gap-2"><input type="email" placeholder="Email address" class="flex-1 px-4 py-2.5 rounded-sm text-xs" required><button type="submit" class="btn-neon px-4 py-2.5 rounded-sm text-xs"><i data-lucide="arrow-right" class="w-4 h-4"></i></button></form></div></div><div class="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4"><p class="text-gray-600 text-[10px] uppercase tracking-wider">© 2025 Haifar Collection. All rights reserved. Made by Umar Murtala.</p><div class="flex gap-6"><a href="#" class="text-gray-600 text-[10px] uppercase tracking-wider hover:text-neon transition-colors">Privacy</a><a href="#" class="text-gray-600 text-[10px] uppercase tracking-wider hover:text-neon transition-colors">Terms</a><a href="#" class="text-gray-600 text-[10px] uppercase tracking-wider hover:text-neon transition-colors">Cookies</a></div></div></div></footer>
+<div id="toast" class="toast"></div>
+<script src="script.js" defer></script>
+</body>
+</html>
